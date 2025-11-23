@@ -1,0 +1,37 @@
+/* Simple & clean styles for Alina's homepage */
+:root{
+  --bg: #f7f9fb;
+  --card: #ffffff;
+  --accent: #1f6feb;
+  --text: #0b1220;
+}
+*{box-sizing:border-box}
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  margin:0;
+  line-height:1.5;
+}
+.container{
+  max-width:900px;
+  margin:36px auto;
+  padding:20px;
+}
+header h1{margin:0 0 6px 0;font-size:2rem}
+.subtitle{margin:0 0 18px 0;color:#333}
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:18px;
+  margin-bottom:16px;
+  box-shadow:0 6px 18px rgba(18,30,56,0.06);
+}
+.card h2{margin-top:0;color:var(--accent)}
+ul,ol{margin:8px 0 0 20px}
+.images .image-grid{display:flex;gap:14px;flex-wrap:wrap}
+.images img{width:100%;height:auto;border-radius:8px;display:block}
+.images figure{flex:1 1 320px;margin:0}
+.footer{display:flex;justify-content:space-between;align-items:center}
+.footer a{color:var(--accent);text-decoration:none}
+@media (max-width:600px){.footer{flex-direction:column;gap:8px;align-items:flex-start}}
